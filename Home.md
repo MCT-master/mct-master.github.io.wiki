@@ -2,4 +2,4 @@
 
 ## New content
 
-[] List the new students: https://mct-master.github.io/about/
+- [] List the new MCT 2019 students: https://mct-master.github.io/about/
