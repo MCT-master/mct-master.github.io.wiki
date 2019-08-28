@@ -3,7 +3,7 @@
 ## New content
 
 - [] List the new MCT 2019 students: https://mct-master.github.io/about/
-- [] Create a new subsection called "Miscellanea"
+- [] Create a new subsection called "Miscellanea" (change it from the "Test" section)
 
 ## Improvements
 
